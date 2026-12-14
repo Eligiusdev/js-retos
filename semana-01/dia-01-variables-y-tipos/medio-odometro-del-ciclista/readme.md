@@ -32,7 +32,7 @@ console.log(resumen);
 
 ## 🛠️ Uso
 
-1. Guarda el código en un archivo llamado `recorrido.js`.
+1. Guarda el código en un archivo llamado `index.js`.
 2. Abre tu terminal y ejecuta el siguiente comando:
 
 ```bash
