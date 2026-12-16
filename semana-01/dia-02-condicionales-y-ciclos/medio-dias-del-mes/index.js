@@ -23,7 +23,6 @@ if (Number.isNaN(mes)) {
             console.log(31);
             break;
 
-
         case 4:
         case 6:
         case 9:
