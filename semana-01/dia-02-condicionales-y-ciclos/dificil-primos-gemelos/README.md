@@ -64,4 +64,6 @@ Los datos crecen de acuerdo con la cota superior `O(N · √N)`, aunque los valo
 
 Pon un breakpoint en la línea `if (n % d === 0)` dentro del segundo ciclo interno, inicia la depuración de `index.js` y añade `n`, `d` y `operaciones` al panel **Watch**. Al detenerse, esos valores muestran el número que se prueba, el divisor actual y el contador acumulado.
 
+<img width="1516" height="952" alt="image" src="https://github.com/user-attachments/assets/6f2cba1d-7560-4b43-b1da-bbba2e3fcc67" />
+
 
